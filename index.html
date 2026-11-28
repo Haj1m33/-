@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ипотечный калькулятор</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="calculate">
+            <h1>Калькулятор ипотеки</h1>
+            <p class="subtitle">Рассчитайте ваш ежемесячный платёж за минуту</p>
+
+            <label>Стоимость недвижимости, ₽</label>
+            <input type="number" class="cost" placeholder="10 000 000">
+
+            <label>Первоначальный взнос, ₽</label>
+            <input type="number" class="contribution" placeholder="2 000 000">
+
+            <label>Срок кредита, лет</label>
+            <input type="number" class="years" placeholder="20">
+
+            <label>Процентная ставка, %</label>
+            <input type="number" class="percent" placeholder="18" step="0.1">
+
+            <button class="btn">Рассчитать платёж</button>
+            <button class="btn__reset">Сбросить значения</button>
+
+            <div class="result-box">
+                <span class="result-label">Ежемесячный платёж:</span>
+                <span class="result" id="result">—</span>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
